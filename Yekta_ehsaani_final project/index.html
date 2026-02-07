@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>فیت‌لند - فروشگاه لوازم ورزشی</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body { 
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #fafafa;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body>
+  <div class="mobile-header">
+    <div class="mobile-header-top-row">
+      <button class="mobile-menu-btn mobile-only">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="logo-section mobile-logo-container">
+        <div class="logo">FitLand</div>
+      </div>
+
+    </div>
+    <div class="search-section mobile-search-container">
+      <div class="search-box">
+        <input type="text" placeholder="جست و جو">
+        <button class="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="top-bar mobile-hidden">
+    با عضویت در فیت لند اولین ارسال ما مهمون ما باش :)
+  </div>
+
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu">
+    <div class="mobile-menu-header">
+      <div class="mobile-logo">FitLand</div>
+      <div class="mobile-close-btn"><i class="fas fa-times"></i></div>
+    </div>
+    <div class="mobile-search">
+      <input type="text" placeholder="جستجو...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+    <div class="mobile-nav">
+      <a href="#"><i class="fas fa-male"></i> مردانه</a>
+      <a href="#"><i class="fas fa-female"></i> زنانه</a>
+      <a href="#"><i class="fas fa-child"></i> بچگانه</a>
+      <a href="#"><i class="fas fa-dumbbell"></i> لوازم ورزشی</a>
+      <a href="#"><i class="fas fa-glass-whiskey"></i> شیکر و جک</a>
+      <a href="#"><i class="fas fa-star"></i> جدیدترین محصولات</a>
+      <a href="#"><i class="fas fa-bolt"></i> تخفیفات ویژه</a>
+      <a href="#"><i class="fas fa-crown"></i> پرفروش ترین ها</a>
+    </div>
+    <div class="mobile-user">
+      <a href="#"><i class="far fa-user"></i> ثبت نام / ورود</a>
+      <a href="#" class="mobile-cart">
+        <i class="fas fa-shopping-cart"></i>
+        سبد خرید
+        <span class="cart-count">۰</span>
+      </a>
+    </div>
+  </div>
+
+  <header class="main-header">
+    <div class="container">
+      <div class="header-content">
+        <!-- لوگو -->
+        <div class="logo-section">
+          <div class="logo">FitLand</div>
+          <div class="logo-subtitle mobile-hidden">فروشگاه لوازم ورزشی فیت لند</div>
+        </div>
+
+        <div class="search-section desktop-only">
+          <div class="search-box">
+            <input type="text" placeholder="جستجو در محصولات...">
+            <button class="search-btn">
+              <i class="fas fa-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="user-section desktop-only">
+          <button class="login-btn">
+            <i class="far fa-user"></i>
+            ثبت نام | ورود
+          </button>
+          <div class="cart-icon">
+            <div class="cart-circle">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="cart-badge">۰</div>
+          </div>
+        </div>
+
+
+      </div>
+
+
+<nav class="main-nav desktop-only">
+        <div class="nav-categories">
+          <a href="#">مردانه</a>
+          <a href="#">زنانه</a>
+          <a href="#">بچگانه</a>
+          <a href="#">لوازم ورزشی</a>
+          <a href="#">شیکر و جک</a>
+        </div>
+        <div class="nav-spacer"></div>
+        <div class="nav-promotions">
+          <a href="#"><i class="fas fa-star"></i> جدید ترین محصولات</a>
+          <a href="#"><i class="fas fa-bolt"></i> تخفیفات ویژه</a>
+          <a href="#"><i class="fas fa-crown"></i> پرفروش ترین ها</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <img src="./assets/banner0.png" alt="بنر تبلیغاتی" class="mobile-banner">
+  </section>
+
+  <section class="products-section new-products">
+    <div class="container">
+      <div class="section-title-mobile">
+
+        <a href="#" class="mobile-view-all">
+          <i class="fas fa-arrow-left"></i>
+          مشاهده همه
+        </a>
+      </div>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-card-inner">
+            <div class="product-image">
+              <img src="./assets/Mrs1.jpg" alt="محصول زنانه">
+            </div>
+            <div class="product-discount-box">
+              <h3>جدید ترین تخفیفات فصل برند نایک</h3>
+              <p>۵۰٪ تخفیف روی تمام محصولات</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card-inner">
+            <div class="product-image">
+              <img src="./assets/Mrs2.jpg" alt="محصول زنانه">
+            </div>
+            <div class="product-discount-box">
+              <h3>جدید ترین تخفیفات فصل برند پوما</h3>
+              <p>۵۰٪ تخفیف روی تمام محصولات</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-text mobile-text-center">
+          <p class="mobile-description">جدید ترین محصولات با ارسال رایگان تهیه کنید و در سریع ترین زمان درب منزل تحویل بگیرید</p>
+          <a href="#" class="cta-button mobile-full-width">
+            مشاهده همه محصولات
+            <span>←</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    <img src="./assets/Baner.png" alt="بنر تبلیغاتی" class="mobile-banner">
+  </section>
+
+  <section class="discounts-section">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2>تخفیفات ویژه</h2>
+      </div>
+    </div>
+
+    <div class="discounts-container">
+      <div class="container">
+        <div class="mobile-carousel">
+          <div class="carousel-container">
+            <div class="discount-card mobile-card">
+              <div class="discount-badge">%24</div>
+              <img src="./assets/shoes2.png" alt="کفش نایک">
+              <h3>کفش نایک مدل S-2000</h3>
+              <p class="price">۲۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+
+            <div class="discount-card mobile-card">
+              <div class="discount-badge">%24</div>
+              <img src="./assets/Nike set.png" alt="ست نایک">
+              <h3>ست نایک مدل S-2000</h3>
+              <p class="price">۲۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+
+            <div class="discount-card mobile-card">
+              <div class="vip-badge">VIP</div>
+              <img src="./assets/Nike sweatshirt.png" alt="سویشرت نایک">
+              <h3>سویشرت نایک مدل AO-14</h3>
+              <p class="price">۳۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+          
+          <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shoes-section">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2>جدیدترین کفش‌های ورزشی</h2>
+      </div>
+
+      <div class="mobile-carousel">
+        <div class="carousel-container">
+          <div class="shoe-card mobile-card">
+            <img src="./assets/Nike shoes.png" alt="کفش نایک">
+            <h3>کفش ورزشی نایک مدل Run-X</h3>
+            <p class="price">۲۵۰,۰۰۰ تومان</p>
+            <p class="description">مناسب تمرین و دویدن</p>
+            <div class="color-options">
+              <span class="color-dot black"></span>
+              <span class="color-dot gray"></span>
+              <span class="color-dot dark-gray"></span>
+            </div>
+            <button class="mobile-add-to-cart">
+              <i class="fas fa-cart-plus"></i>
+              افزودن به سبد خرید
+            </button>
+          </div>
+
+          <div class="shoe-card mobile-card">
+            <img src="./assets/shoes1.png" alt="کفش ورزشی">
+            <h3>کفش ورزشی مدل Flex-Pro</h3>
+            <p class="price">۲۸۰,۰۰۰ تومان</p>
+            <p class="description">سبک و راحت برای استفاده روزانه</p>
+            <div class="color-options">
+              <span class="color-dot black"></span>
+              <span class="color-dot gray"></span>
+              <span class="color-dot dark-gray"></span>
+            </div>
+            <button class="mobile-add-to-cart">
+              <i class="fas fa-cart-plus"></i>
+              افزودن به سبد خرید
+            </button>
+          </div>
+
+          <div class="shoe-card mobile-card">
+            <img src="./assets/shoes2.png" alt="کفش ورزشی">
+            <h3>کفش ورزشی مدل Power-Step</h3>
+            <p class="price">۳۲۰,۰۰۰ تومان</p>
+            <p class="description">مناسب تمرین‌های سنگین</p>
+            <div class="color-options">
+              <span class="color-dot black"></span>
+              <span class="color-dot gray"></span>
+              <span class="color-dot dark-gray"></span>
+            </div>
+            <button class="mobile-add-to-cart">
+              <i class="fas fa-cart-plus"></i>
+              افزودن به سبد خرید
+            </button>
+          </div>
+        </div>
+        
+        <div class="carousel-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    <img src="./assets/Baner2.png" alt="بنر تبلیغاتی" class="mobile-banner">
+  </section>
+
+  <section class="discounts-section special-discounts">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2>تخفیفات ویژه</h2>
+      </div>
+    </div>
+
+    <div class="special-discounts-container">
+      <div class="container">
+        <div class="mobile-carousel">
+          <div class="carousel-container">
+            <div class="discount-card mobile-card">
+              <div class="discount-badge">%24</div>
+              <img src="./assets/cyclist.png" alt="دوچرخه سوار">
+              <h3>کفش نایک مدل S-2000</h3>
+              <p class="price">۲۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+
+            <div class="discount-card mobile-card">
+              <div class="discount-badge">%24</div>
+              <img src="./assets/cyclist2.png" alt="دوچرخه سوار">
+              <h3>ست نایک مدل S-2000</h3>
+              <p class="price">۲۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+
+            <div class="discount-card mobile-card">
+              <div class="vip-badge">VIP</div>
+              <img src="./assets/scooter rider.png" alt="اسکوتر سوار">
+              <h3>سویشرت نایک مدل AO-14</h3>
+              <p class="price">۳۰۰,۰۰۰ تومان</p>
+              <p class="size-info">از سایز XS تا XXL</p>
+              <div class="color-options">
+                <span class="color-dot black"></span>
+                <span class="color-dot gray"></span>
+                <span class="color-dot dark-gray"></span>
+              </div>
+              <button class="mobile-add-to-cart">
+                <i class="fas fa-cart-plus"></i>
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+          
+          <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-section bestsellers">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2>پرفروش ترین محصولات</h2>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <div class="product-card-inner">
+            <div class="product-image">
+              <img src="./assets/Nike brand set.png" alt="محصول نایک">
+            </div>
+            <div class="product-discount-box">
+              <h3>جدیدترین تخفیفات فصل برند پوما</h3>
+              <p><span>۵۰٪</span> تخفیف روی تمام محصولات</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-card-inner">
+            <div class="product-image">
+              <img src="./assets/Nike set.png" alt="محصول نایک">
+            </div>
+            <div class="product-discount-box">
+              <h3>جدیدترین تخفیفات فصل برند نایکی</h3>
+              <p><span>۵۰٪</span> تخفیف روی تمام محصولات</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-text mobile-text-center">
+          <p class="mobile-description">پرفروش ترین محصولات با ارسال رایگان تهیه کنید و در سریع ترین زمان درب منزل تحویل بگیرید</p>
+          <a href="#" class="cta-button mobile-full-width">
+            مشاهده همه محصولات
+            <span>←</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    <img src="./assets/Baner3.png" alt="بنر تبلیغاتی" class="mobile-banner">
+  </section>
+
+  <section class="news-section">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2>جدیدترین اخبار ورزشی</h2>
+      </div>
+
+      <div class="news-cards">
+        <div class="news-card mobile-card">
+          <img src="./assets/footballer1.png" alt="فوتبالیست 1">
+          <div class="news-content">
+            <h3>شکست استرالیا در جام جهانی قطر</h3>
+            <p>تیم ملی استرالیا در جام جهانی قطر از حریفان قدرتمند شکست خورد. با وجود تلاش بازیکنان، آنها نتوانستند به مراحل بالاتر صعود کنند.</p>
+            <a href="#" class="news-btn">
+              مشاهده
+              <span>←</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="news-card mobile-card">
+          <img src="./assets/footballer2.png" alt="فوتبالیست 2">
+          <div class="news-content">
+            <h3>افتخارات دیوید بکهام و انتقال به پاریس</h3>
+            <p>دیوید بکهام، یکی از اسطوره‌های فوتبال، دوران حرفه‌ای خود را با موفقیت‌های زیادی پشت سر گذاشت. حالا در پاریس سن ژرمن...</p>
+            <a href="#" class="news-btn">
+              مشاهده
+              <span>←</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section">
+    <div class="container">
+      <div class="section-title-mobile">
+        <h2 class="trust-title">با بیش از ده سال سابقه فروش لوازم ورزشی و لباس های ورزشی</h2>
+      </div>
+      
+      <div class="trust-cards">
+        <div class="trust-card mobile-trust-card">
+          <div class="trust-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <p>پرداخت درب منزل</p>
+        </div>
+
+        <div class="trust-card mobile-trust-card">
+          <div class="trust-icon">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <p>پرداخت قسطی</p>
+        </div>
+
+        <div class="trust-card mobile-trust-card">
+          <div class="trust-icon">
+            <i class="fas fa-shipping-fast"></i>
+          </div>
+          <p>ارسال سریع</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+      </div>
+      <div class="footer-main">
+        <div class="footer-newsletter">
+          <p class="footer-title">خبرنامه فیت‌لند</p>
+          <p class="footer-subtitle">برای دریافت تخفیف های بیشتر ما را دنبال کنید!</p>
+          <div class="social-icons">
+            <span><i class="fab fa-instagram"></i></span>
+            <span><i class="fab fa-telegram"></i></span>
+            <span><i class="fab fa-whatsapp"></i></span>
+            <span><i class="fab fa-youtube"></i></span>
+          </div>
+          <div class="newsletter-form">
+            <input type="email" placeholder="ایمیل خود را وارد کنید...">
+            <button>ثبت</button>
+          </div>
+          <div class="trust-symbols">
+            <img src="./assets/symbols.png" alt="نماد اعتماد">
+          </div>
+
+          <p class="return-info">یک هفته ضمانت بازگشت ✋</p>
+        </div>
+        <div class="footer-accordion">
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>اطلاعات تماس</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="accordion-content">
+              <p><i class="fas fa-map-marker-alt"></i> تهران - تجریش - خیابان سالور</p>
+              <p><i class="fas fa-phone"></i> <span>۰۲۱-۳۵۶۷۸۹</span></p>
+              <p><i class="fas fa-envelope"></i> <span>info@fitland.com</span></p>
+              <p><i class="far fa-clock"></i> شنبه تا چهارشنبه ۹ تا ۱۷</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>راهنمای خرید</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="accordion-content">
+              <p>راهنمای ثبت سفارش</p>
+              <p>شیوه های پرداخت</p>
+              <p>نحوه ارسال سفارش ها</p>
+              <p>نحوه پیگیری محصول</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>خدمات مشتریان</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="accordion-content">
+              <p>سوالات متداول</p>
+              <p>حریم خصوصی</p>
+              <p>گزارش ایراد در سایت</p>
+              <p>شرایط بازگرداندن محصول</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h4>محبوب‌ترین‌ها</h4>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="accordion-content">
+              <p>لباس مردانه</p>
+              <p>کفش فوتبال</p>
+              <p>دوچرخه</p>
+              <p>لباس زنانه</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-description">
+        <h3>فروشگاه اینترنتی فیت‌لند</h3>
+        <p class="description-text">
+          فروشگاه لوازم ورزشی فیت‌لند در سال ۱۴۰۳ کار خود را به صورت حرفه‌ای آغاز کرد
+          و هدف ارائه جدیدترین محصولات ورزشی از قبیل لوازم فوتبال، فوتسال، والیبال،
+          بسکتبال، تنیس و… همچنین پوشاک ورزشی و تجهیزات سفر از برندهای معتبر دنیا
+          با قیمتی قابل اطمینان و با بهترین مشاوره و کارشناسان ورزشی فعالیت می‌کند.
+          فروشگاه فیت‌لند دارای نماد اعتماد از وزارت صنعت، معدن و تجارت می‌باشد و
+          تمامی محصولات خود را با ۷ روز ضمانت بازگشت همراه با گارانتی اصالت و سلامت
+          فیزیکی، با سریع‌ترین روش‌های ارسال به سراسر ایران در اختیار مشتریان خود
+          قرار می‌دهد.
+        </p>
+      </div>
+    </div>
+    <div class="copyright">
+      تمامی حقوق مادی و معنوی این وبسایت برای مجموعه فیت‌لند محفوظ می‌باشد.
+      <div class="mobile-app-links">
+        <a href="#" class="app-link">
+          <i class="fab fa-google-play"></i>
+          دانلود از گوگل پلی
+        </a>
+        <a href="#" class="app-link">
+          <i class="fab fa-apple"></i>
+          دانلود از اپ استور
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="mobile.js"></script>
+</body>
+</html>
